@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demae Downhill</title>
+<link rel="icon" href="data:,">
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="hud" hidden>
+  <div id="offers"></div>
+  <div id="wallet"><b id="yen"></b><span id="stars"></span><span id="sky"></span></div>
+  <div id="toast" aria-live="polite"></div>
+  <div id="count"></div>
+  <div id="prompt"></div>
+  <div id="left"><div id="jobs"></div><div id="radar"><canvas id="mini" width="440" height="440"></canvas><span id="far"></span></div></div>
+  <div id="right"><div id="stack"><div id="trays"></div><span id="steady"></span></div><div id="speed"><b>0</b><span>km/h</span></div></div>
+</div>
+<main id="panel" hidden></main>
+<div id="fade"></div>
+<div id="loading">Opening the shop…</div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
